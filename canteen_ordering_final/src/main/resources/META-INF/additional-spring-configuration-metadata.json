@@ -1,0 +1,12 @@
+{"properties": [
+  {
+    "name": "canteen.admin.password",
+    "type": "java.lang.String",
+    "description": "A description for 'canteen.admin.password'"
+  },
+  {
+    "name": "canteen.admin.username",
+    "type": "java.lang.String",
+    "description": "A description for 'canteen.admin.username'"
+  }
+]}
